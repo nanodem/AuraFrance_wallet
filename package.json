@@ -1,0 +1,15 @@
+{
+  "name": "aurafrance_wallet_default",
+  "version": "1.0.0",
+  "description": "Default fallback app for AuraFrance_wallet - exposes README and keeps app alive",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
